@@ -36,6 +36,18 @@ If your bot is hosted on a digital ocean droplet, this allows you to get your dr
 
 [link](https://github.com/LanceMaverick/skybeard_digitalocean)
 
+## NatRail Enquiry
+
+# Science and Mathematics
+## Enigma
+
+## Math
+
+## Teleplot
+
+
+
+
 
 # Gaming
 ## WoWs
@@ -70,4 +82,4 @@ Reminds you to go to the gym. Can check in to your gym using the location send f
 ## Baby feeder
 After one of the Skybeard developers went and got a baby, we thought it would be useful to have Skybeard remind him when it's feeding time!
 
-![https://github.com/LanceMaverick/skybeard_babyfeeder](link)
+[link](https://github.com/LanceMaverick/skybeard_babyfeeder)
