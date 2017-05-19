@@ -29,7 +29,7 @@ Answers questions that start with "skybeard, ". This trigger word is customizabl
 
 [link](https://github.com/LanceMaverick/skybeard_willbot)
 
-
+***
 # Tech tools
 ## Digital Ocean
 If your bot is hosted on a digital ocean droplet, this allows you to get your droplet IP (if you're a bot admin). Digital Ocean recently extended their web API, so more features will be added soon
@@ -38,6 +38,8 @@ If your bot is hosted on a digital ocean droplet, this allows you to get your dr
 
 ## NatRail Enquiry
 
+
+***
 # Science and Mathematics
 ## Enigma
 
@@ -46,9 +48,7 @@ If your bot is hosted on a digital ocean droplet, this allows you to get your dr
 ## Teleplot
 
 
-
-
-
+***
 # Gaming
 ## WoWs
 Track personal and ship stats in World of Warships
@@ -62,6 +62,7 @@ Track steam and game news as well as your stats in Dota 2 and Overwatch. (Soon t
 [link](https://github.com/LanceMaverick/skybeard_gaming)
 
 
+***
 # Bit of fun
 ## Sentiment
 Uses sentiment analysis to track the emotional trends of your chat. See your "sentiment distribution" and a comparison of the average sentiment of each chat participant.
