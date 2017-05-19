@@ -1,5 +1,5 @@
 This is a list of beards known to, or created by us, that are hosted on github.
-
+***
 # Organization and productivity
 ## Daily Report
 You send the bot a config file with your location, favourite news sites and, if you commute by train in the UK, your departure and destination stations and with one command, Skybeard will send you a personalised webpage with the weather forecast, news headlines and live train statuses.
